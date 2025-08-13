@@ -1,0 +1,39 @@
+name -admin, pass --admin123
+
+-- Create Database
+CREATE DATABASE attendance_db;
+USE attendance_db;
+
+-- Table for Teachers (Login)
+CREATE TABLE teachers (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
+
+-- Insert Sample Teacher (username: admin, password: admin123)
+INSERT INTO teachers (username, password)
+VALUES ('admin', MD5('admin123'));
+
+-- Table for Students
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    roll_no VARCHAR(50) NOT NULL UNIQUE
+);
+
+-- Insert Sample Students
+INSERT INTO students (name, roll_no) VALUES
+('Rahul Sharma', '101'),
+('Priya Verma', '102'),
+('Amit Singh', '103'),
+('Sneha Kapoor', '104');
+
+-- Table for Attendance
+CREATE TABLE attendance (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    student_id INT NOT NULL,
+    date DATE NOT NULL,
+    status ENUM('Present','Absent') NOT NULL,
+    FOREIGN KEY (student_id) REFERENCES students(id)
+);

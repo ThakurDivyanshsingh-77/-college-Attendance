@@ -1,0 +1,102 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f5f6fa;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.filters {
+    margin-bottom: 15px;
+}
+
+.filters form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filters input, .filters button, .filters .reset {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.filters button {
+    background: #2575fc;
+    color: white;
+    border: none;
+}
+
+.filters .reset {
+    background: #dc3545;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.filters button:hover {
+    background: #1e63d9;
+}
+
+.filters .reset:hover {
+    background: #b52b39;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #2575fc;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tbody tr:hover {
+    background: #eef3ff;
+}
+
+td.present {
+    color: #28a745;
+    font-weight: bold;
+}
+
+td.absent {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #218838;
+}

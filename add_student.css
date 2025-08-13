@@ -1,0 +1,146 @@
+/* ----------- Reset & Fonts ----------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+/* ----------- Container Card ----------- */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px 35px;
+    border-radius: 15px;
+    width: 380px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.5s ease-in-out;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* ----------- Heading ----------- */
+h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* ----------- Messages ----------- */
+.error, .success {
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 15px;
+    animation: slideIn 0.3s ease-in-out;
+}
+
+.error {
+    background: rgba(231, 76, 60, 0.2);
+    color: #ff4f4f;
+    border: 1px solid rgba(231, 76, 60, 0.4);
+}
+
+.success {
+    background: rgba(39, 174, 96, 0.2);
+    color: #2ecc71;
+    border: 1px solid rgba(39, 174, 96, 0.4);
+}
+
+/* ----------- Form Labels ----------- */
+label {
+    font-weight: bold;
+    color: white;
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* ----------- Input Fields ----------- */
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+input[type="text"]:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.4);
+    transform: scale(1.02);
+}
+
+/* ----------- Submit Button ----------- */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    transform: translateY(-2px);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ----------- Back Link ----------- */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: white;
+    text-shadow: 0px 0px 5px white;
+}
+
+/* ----------- Animations ----------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
